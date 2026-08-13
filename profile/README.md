@@ -1,6 +1,6 @@
 ## Project Philosophy
 
-FOXHOLE TEAM supports the ideas of the [cypherpunk movement](https://en.wikipedia.org/wiki/Cypherpunk): the right to privacy, the freedom to use cryptography, decentralization, and the ability of individuals to control their own data and digital communications.
+FOXHOLE TEAM supports the ideas of the [cypherpunk movement](https://en.wikipedia.org/wiki/Cypherpunk). The right to privacy, the freedom to use cryptography, decentralization, and the ability of individuals to control their own data and digital communications.
 
 We believe that privacy is not about hiding something, but about the fundamental right to decide who can access your information and under what conditions.
 
