@@ -1,3 +1,36 @@
+<p align="center">
+  <img
+    src="https://github.com/foxhole-team/foxhole-core/blob/main/media/fhg.gif"
+    alt="FoxHole Guard"
+    width="180"
+    height="180"
+  >
+</p>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1400&pause=999999&color=FF6A00&center=true&vCenter=true&repeat=false&cursor=false&width=245&height=60&lines=FOXHOLE"
+    alt="FOXHOLE"
+  ><img
+    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1400&pause=999999&color=00F7FF&center=true&vCenter=true&repeat=false&cursor=false&width=175&height=60&lines=TEAM"
+    alt="TEAM"
+  >
+</p>
+<p align="center">
+  <sub>
+    <code>PRIVACY :: CRYPTOGRAPHY :: SECURITY :: DECENTRALIZATION</code>
+  </sub>
+</p>
+
+<p align="center">
+  <code>[ OPEN SOURCE ]</code>
+  &nbsp;
+  <code>[ MINIMAL TRUST ]</code>
+  &nbsp;
+  <code>[ TELEMETRY: OFF ]</code>
+</p>
+
+---
+
 ## Project Philosophy
 
 FOXHOLE TEAM supports the ideas of the [cypherpunk movement](https://en.wikipedia.org/wiki/Cypherpunk). The right to privacy, the freedom to use cryptography, decentralization, and the ability of individuals to control their own data and digital communications.
@@ -55,23 +88,35 @@ By using FOXHOLE TEAM projects, users accept these limitations and are responsib
 
 Core developers of FOXHOLE TEAM building open-source privacy, cryptography, security, and decentralized tools inspired by cypherpunk principles.
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
       <a href="https://github.com/mrmerovingian">
-        <img src="https://github.com/mrmerovingian.png?size=100" width="100px;" alt="mrmerovingian"/><br />
+        <img
+          src="https://github.com/mrmerovingian.png?size=100"
+          width="100px"
+          alt="mrmerovingian"
+        ><br>
         <sub><b>mrmerovingian</b></sub>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/hellishdeath0">
-        <img src="https://github.com/hellishdeath0.png?size=100" width="100px;" alt="HellishDeath0"/><br />
+        <img
+          src="https://github.com/hellishdeath0.png?size=100"
+          width="100px"
+          alt="HellishDeath0"
+        ><br>
         <sub><b>HellishDeath0</b></sub>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/WebSeraf">
-        <img src="https://github.com/WebSeraf.png?size=100" width="100px;" alt="WebSeraf"/><br />
+        <img
+          src="https://github.com/WebSeraf.png?size=100"
+          width="100px"
+          alt="WebSeraf"
+        ><br>
         <sub><b>WebSeraf</b></sub>
       </a>
     </td>
