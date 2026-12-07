@@ -36,24 +36,56 @@ We stand for:
 - independent auditing.
 
 ## FoxHole Team Roadmap
-
 <p align="center">
   <img src="./roadmap.gif" alt="The FoxHole pilot steering toward a distant exoplanet" width="640">
 </p>
 
-1. **Android widgets.** Update the home screen widgets in FoxHole Guard and FoxHole VPN to match each app’s new design.
-2. **FoxHole installer for OpenWrt.** Expand router compatibility and add language selection, automatic router discovery, and installation over SSH using a password or an SSH key.
-3. **F-Droid.** Prepare FoxHole Guard and FoxHole VPN for inclusion in the F-Droid catalog.
-4. **Desktop clients.** Release clients for macOS, Linux, and Windows.
-5. **Google Play.** Prepare FoxHole VPN and FoxHole Guard for release on Google Play.
-6. **iOS.** Launch beta testing of the iOS client through TestFlight.
-7. **FoxHole Sentinel.** Begin full-scale development of the security module in FoxHole Guard. We’ll develop it in three stages.
 
-   1. **Android scanning over USB.** Use one Android phone to check another over a USB cable with Android Debug Bridge (ADB). We’ll start by looking for known indicators of Pegasus, possible traces of data extraction with Cellebrite tools, and signs of other surveillance software.
-   2. **Home network audit.** Discover devices on the local network and check the services they expose for known vulnerabilities.
-   3. **Local AI.** Integrate compact AI models into the app to correlate findings with network events. Each report will explain what triggered a finding. All analysis will run locally on your devices.
+### 1. Android and iOS widgets
 
-You can support the project and its continued development on [GitHub](https://github.com/foxhole-team/foxhole-guard#-support-development).
+Update the FoxHole Guard and FoxHole VPN widgets to match each app’s new design.
+
+### 2. FoxHole installer for OpenWrt
+
+Add language selection, automatic router discovery, and installation over SSH with either a password or an SSH key. Expand compatibility to cover more routers.
+
+### 3. F-Droid
+
+Prepare FoxHole Guard and FoxHole VPN for publication in the F-Droid catalog.
+
+### 4. Desktop clients
+
+Release clients for macOS, Linux, and Windows with both command-line (CLI) and graphical (GUI) interfaces.
+
+### 5. Google Play
+
+Prepare FoxHole VPN and FoxHole Guard for release on Google Play.
+
+### 6. iOS
+
+Launch the iOS client beta through TestFlight.
+
+### 7. FoxHole Sentinel
+
+Begin full-scale development of FoxHole Sentinel, the security module in FoxHole Guard. The work will proceed in three stages.
+
+#### 7.1 Scan another Android device over USB
+
+One Android phone will be able to scan another over USB using Android Debug Bridge (ADB). Initial checks will look for indicators of Pegasus infection, possible traces of data extraction by Cellebrite tools, and signs of other surveillance tools.
+
+#### 7.2 Home network audit
+
+Discover devices on the local network and check reachable network services for known vulnerabilities.
+
+#### 7.3 On-device AI
+
+Integrate our own compact AI models into the app to correlate findings with network events and track anomalies. All analysis will run locally on your devices.
+
+### 8. AI across our apps
+
+**Complete the transition to AI models across our apps for anonymity and security. Release version 2.0-AI of each app.**
+
+**You can support the project’s continued development on [GitHub](https://github.com/foxhole-team/foxhole-guard#-support-development).**
 
 ## Responsible Use
 
