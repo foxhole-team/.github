@@ -1,32 +1,19 @@
 <p align="center">
-  <img
-    src="https://github.com/foxhole-team/foxhole-core/blob/main/media/fhg.gif"
-    alt="FoxHole Guard"
-    width="180"
-    height="180"
-  >
-</p>
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1400&pause=999999&color=FF6A00&center=true&vCenter=true&repeat=false&cursor=false&width=245&height=60&lines=FOXHOLE"
-    alt="FOXHOLE"
-  ><img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1400&pause=999999&color=00F7FF&center=true&vCenter=true&repeat=false&cursor=false&width=175&height=60&lines=TEAM"
-    alt="TEAM"
-  >
-</p>
-<p align="center">
-  <sub>
-    <code>PRIVACY :: CRYPTOGRAPHY :: SECURITY :: DECENTRALIZATION</code>
-  </sub>
+  <picture>
+    <img src="./foxhole-team.webp" alt="FoxHole Team" width="291">
+  </picture>
 </p>
 
 <p align="center">
-  <code>[ OPEN SOURCE ]</code>
-  &nbsp;
-  <code>[ MINIMAL TRUST ]</code>
-  &nbsp;
-  <code>[ TELEMETRY: OFF ]</code>
+  <strong>Open-source privacy tools for Android and OpenWrt</strong><br>
+  <sub>Encrypted routing &nbsp;·&nbsp; DNS filtering &nbsp;·&nbsp; On-device threat detection &nbsp;·&nbsp; No telemetry</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/foxhole-team/foxhole-guard">FoxHole Guard</a> &nbsp;·&nbsp;
+  <a href="https://github.com/foxhole-team/foxhole-vpn">FoxHole VPN</a> &nbsp;·&nbsp;
+  <a href="https://github.com/foxhole-team/foxhole-openwrt-client">OpenWrt client</a> &nbsp;·&nbsp;
+  <a href="https://foxhole-team.github.io/foxhole-guide/">User guide</a>
 </p>
 
 ---
@@ -47,6 +34,26 @@ We stand for:
 - local data processing wherever possible;
 - minimal trust in infrastructure and external services;
 - independent auditing.
+
+## FoxHole Team Roadmap
+
+<p align="center">
+  <img src="./roadmap.gif" alt="The FoxHole pilot steering toward a distant exoplanet" width="640">
+</p>
+
+1. **Android widgets.** Update the home screen widgets in FoxHole Guard and FoxHole VPN to match each app’s new design.
+2. **FoxHole installer for OpenWrt.** Expand router compatibility and add language selection, automatic router discovery, and installation over SSH using a password or an SSH key.
+3. **F-Droid.** Prepare FoxHole Guard and FoxHole VPN for inclusion in the F-Droid catalog.
+4. **Desktop clients.** Release clients for macOS, Linux, and Windows.
+5. **Google Play.** Prepare FoxHole VPN and FoxHole Guard for release on Google Play.
+6. **iOS.** Launch beta testing of the iOS client through TestFlight.
+7. **FoxHole Sentinel.** Begin full-scale development of the security module in FoxHole Guard. We’ll develop it in three stages.
+
+   1. **Android scanning over USB.** Use one Android phone to check another over a USB cable with Android Debug Bridge (ADB). We’ll start by looking for known indicators of Pegasus, possible traces of data extraction with Cellebrite tools, and signs of other surveillance software.
+   2. **Home network audit.** Discover devices on the local network and check the services they expose for known vulnerabilities.
+   3. **Local AI.** Integrate compact AI models into the app to correlate findings with network events. Each report will explain what triggered a finding. All analysis will run locally on your devices.
+
+You can support the project and its continued development on [GitHub](https://github.com/foxhole-team/foxhole-guard#-support-development).
 
 ## Responsible Use
 
